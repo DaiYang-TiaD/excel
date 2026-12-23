@@ -1,0 +1,7 @@
+# 临时 / 构建产物
+tmp-*
+*.tmp
+node_modules/
+
+# 测试用的库副本（正式版已内嵌在 excel-merger.html 中）
+xlsx.full.min.js
